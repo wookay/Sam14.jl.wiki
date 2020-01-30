@@ -1,0 +1,1 @@
+三國志 IV 電脳電撃編 05 - 決起 https://www.youtube.com/watch?v=p9K-Vv6IAzU
